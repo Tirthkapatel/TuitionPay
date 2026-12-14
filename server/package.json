@@ -1,0 +1,16 @@
+{
+  "name": "shree-hari-tuition-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Your Tuition Classes fees server (Node, Vercel api/ style + local server)",
+  "main": "api/index.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/local.js",
+    "test": "node --test test/*.test.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.14.0"
+  }
+}

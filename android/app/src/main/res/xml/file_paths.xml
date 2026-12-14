@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="qr_cache" path="qr/" />
+    <cache-path name="receipts" path="receipts/" />
+    <cache-path name="backups" path="backups/" />
+    <cache-path name="cache_root" path="." />
+    <files-path name="files_root" path="." />
+    <external-files-path name="external_files_root" path="." />
+</paths>

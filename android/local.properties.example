@@ -1,0 +1,6 @@
+# Copy to local.properties (git-ignored) and fill your own values.
+sdk.dir=/path/to/Android/sdk
+ADMIN_EMAIL=admin@example.com
+SERVER_URL=https://your-project.vercel.app
+CLASS_NAME_EN=Your Tuition Classes
+CLASS_NAME_GU=તમારા ટ્યુશન ક્લાસીસ

@@ -1,0 +1,22 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+**/google-services.json
+**/google_services.xml
+keystore/*.keystore
+keystore/*.jks
+keystore/keystore.properties
+android/local.properties
+*.apk
+*.aab
+*.idsig
+
+# Build / deps
+**/build/
+**/.gradle/
+**/.kotlin/
+**/.gradle-home/
+node_modules/
+server/data/
+.DS_Store
